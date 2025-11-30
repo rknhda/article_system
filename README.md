@@ -60,7 +60,7 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 
 ## github
-git clone https://github.com/username/repository-name.git
+git clone https://github.com/rknhda/article_system.git
 cd repository-name
 
 ## menjalankan 
